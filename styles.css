@@ -1,0 +1,55 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fcfcfc;
+}
+
+/* Sección Hero / Pantalla de Presentación */
+.hero-section {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+width: 280px;  /* Aumenta el tamaño del círculo (antes era 200px) */
+    height: 280px; /* Debe ser igual al ancho para mantener el círculo perfecto */
+    object-fit: cover; /* Llena el espacio sin deformar ni aplastar la imagen */
+    object-position: center; /* Fuerza a que el centro de tu foto sea el punto focal */
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease;
+}
+
+/* El efecto al pasar el mouse */
+.profile-photo:hover {
+    transform: scale(1.08); /* Crece un poquito cuando le pasas el cursor */
+}
+/* Tipografía y bordes */
+h2 {
+    color: #1e3c72;
+    font-weight: 600;
+}
+
+.card {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+    transform: translateY(-5px);
+}
+
+.text-justify {
+    text-align: justify;
+}
